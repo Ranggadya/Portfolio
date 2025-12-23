@@ -14,7 +14,7 @@ const Portfolio = () => {
       setLoading(true);
       try {
         const { data, error } = await supabase
-          .from('Certifikat')
+          .from('certifikat')
           .select('*')
           .order('id', { ascending: false });
 
@@ -32,7 +32,7 @@ const Portfolio = () => {
 
     fetchCertificates();
   }, []);
-
+  
   useEffect(() => {
     setCurrentPage(1);
   }, [activeTab]);
@@ -299,7 +299,7 @@ const Portfolio = () => {
         </div>
       </div>
 
-      <style jsx>{`
+      <style>{`
         @keyframes blob {
           0% { transform: translate(0px, 0px) scale(1); }
           33% { transform: translate(30px, -50px) scale(1.1); }

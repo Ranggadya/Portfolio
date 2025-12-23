@@ -77,8 +77,8 @@ const SocialLink = memo(({ icon: Icon, link }) => (
 const TYPING_SPEED = 100;
 const ERASING_SPEED = 50;
 const PAUSE_DURATION = 2000;
-const WORDS = ["Front End Developer", "Back-End Developer", "Wed Design "]; // Teks Berjalan
-const TECH_STACK = ["React", "Javascript", "Node.js", "Tailwind"]; // Skill di Home
+const WORDS = ["Front End Developer", "Back-End Developer", "Web Designer"]; // Teks Berjalan
+const TECH_STACK = ["ReactJS", "Javascript", "NextJs", "Tailwind CSS", "GO"]; // Skill di Home
 const SOCIAL_LINKS = [
   { icon: Github, link: "https://github.com/Ranggadya" },
   { icon: Linkedin, link: "https://www.linkedin.com/in/ranggadya/" },
@@ -143,13 +143,9 @@ const Home = () => {
 
   // Lottie configuration
   const lottieOptions = {
-    src: "https://lottie.host/58753882-bb6a-49f5-a2c0-950eda1e135a/NLbpVqGegK.lottie",
+    src: "public/Web Development.lottie",
     loop: true,
     autoplay: true,
-    rendererSettings: {
-      preserveAspectRatio: 'xMidYMid slice',
-      progressiveLoad: true,
-    },
     style: { width: "100%", height: "100%" },
     className: `w-full h-full transition-all duration-500 ${
       isHovering 
@@ -183,7 +179,7 @@ const Home = () => {
                 <p className="text-base md:text-lg text-gray-400 max-w-xl leading-relaxed font-light"
                   data-aos="fade-up"
                   data-aos-delay="1000">
-                  Crafting Code, Building Solutions..
+                  Make it work. Make it fast. Make it clean.
                 </p>
 
                 {/* Tech Stack */}
